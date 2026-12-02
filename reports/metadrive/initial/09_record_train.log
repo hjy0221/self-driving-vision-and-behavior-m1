@@ -1,0 +1,33 @@
+COMMAND ['.cache/metadrive-venv/bin/python', '-u', '-m', 'm1.metadrive_chapters', 'record9', '--steps', '12', '--split', 'train', '--traffic', '0.12', '--output', 'artifacts/metadrive-validation/20261202T082419Z/recordings']
+[38;20m[INFO] Environment: MetaDriveEnv[0m
+[38;20m[INFO] MetaDrive version: 0.4.3[0m
+[38;20m[INFO] Sensors: [lidar: Lidar(), side_detector: SideDetector(), lane_line_detector: LaneLineDetector(), MAIN: RGBCamera(160, 160), semantic: MacSemanticCamera(160, 160), main_camera: MainCamera(960, 600)][0m
+[38;20m[INFO] Render Mode: onscreen[0m
+[38;20m[INFO] Horizon (Max steps per agent): None[0m
+[33;20m[WARNING] You have set norm_pixel = False, which means the observation will be uint8 values in [0, 255]. Please make sure you have parsed them later before feeding them to network! (metadrive_env.py:116)[0m
+[38;20m[INFO] Assets version: 0.4.3[0m
+[38;20m[INFO] Known Pipes: CocoaGraphicsPipe[0m
+[33;20m[WARNING] You are using too large buffer! The height is 160, and width is 160. It may lower the sample efficiency! Consider reducing buffer size or use cuda image by set [image_on_cuda=True]. (base_camera.py:49)[0m
+[33;20m[WARNING] You are using too large buffer! The height is 160, and width is 160. It may lower the sample efficiency! Consider reducing buffer size or use cuda image by set [image_on_cuda=True]. (base_camera.py:49)[0m
+[38;20m[INFO] Start Scenario Index: 0, Num Scenarios : 1[0m
+{
+  "mode": "record9",
+  "map": "SCS",
+  "seed": 0,
+  "steps": 12,
+  "reason": "step limit",
+  "samples_saved": 12,
+  "model_steering_steps": 0,
+  "displacement_m": 1.4175782203674316,
+  "final_speed_kmh": 8.947870731353786,
+  "initial_lane_error_m": 0.0,
+  "final_lane_error_m": 0.0,
+  "semantic_pixel_counts": {
+    "0": 153704,
+    "3": 147961,
+    "8": 4706,
+    "10": 829
+  },
+  "unknown_semantic_pixels": 147961
+}
+FAIL {'mode': 'record9', 'map': 'SCS', 'seed': 0, 'steps': 12, 'reason': 'step limit', 'samples_saved': 12, 'model_steering_steps': 0, 'displacement_m': 1.4175782203674316, 'final_speed_kmh': 8.947870731353786, 'initial_lane_error_m': 0.0, 'final_lane_error_m': 0.0, 'semantic_pixel_counts': {'0': 153704, '3': 147961, '8': 4706, '10': 829}, 'unknown_semantic_pixels': 147961}

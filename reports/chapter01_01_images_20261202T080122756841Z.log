@@ -1,0 +1,12 @@
+UTC 2026-12-02T08:01:22.756841+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter1/01_images.py']
+PROFILE quick
+M1 execution: Chapter1, quick=True, headless=True, outputs=./artifacts/quick/Chapter1
+Image height:  480
+Image width:  320
+Channels:  3
+First pixel (B,G,R):  [255 253 255]
+Blur 0.00023126602172851562
+Gaussian 0.001119852066040039
+Median 0.01578497886657715
+Bilateral 0.024092912673950195

@@ -1,0 +1,20 @@
+UTC 2026-12-02T08:05:55.017127+00:00
+COMMAND ['./.venv/bin/python', 'scripts/check_legacy_models.py']
+TensorFlow 2.16.2 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+2026-12-02 17:05:57.134286: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M1
+2026-12-02 17:05:57.134320: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 8.00 GB
+2026-12-02 17:05:57.134332: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 2.67 GB
+2026-12-02 17:05:57.134351: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2026-12-02 17:05:57.134367: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+Loaded upstream weights: ./Chapter5/mnist.h5
+{'chapter': 'Chapter5', 'model': 'mnist', 'input': (28, 28, 1), 'output': (1, 10), 'status': 'PASS: real forward + native save/reload equality'}
+Loaded upstream weights: ./Chapter6/mnist.h5
+{'chapter': 'Chapter6', 'model': 'mnist', 'input': (28, 28, 1), 'output': (1, 10), 'status': 'PASS: real forward + native save/reload equality'}
+Loaded upstream weights: ./Chapter6/cifar10.h5
+{'chapter': 'Chapter6', 'model': 'cifar10', 'input': (32, 32, 3), 'output': (1, 10), 'status': 'PASS: real forward + native save/reload equality'}
+Loaded upstream weights: ./Chapter8/behave.h5
+{'chapter': 'Chapter8', 'model': 'behave', 'input': (66, 200, 3), 'output': (1, 1), 'status': 'PASS: real forward + native save/reload equality'}
+Loaded upstream weights: ./Chapter9/fc_densenet.h5
+{'chapter': 'Chapter9', 'model': 'fc_densenet', 'input': (160, 160, 3), 'output': (1, 160, 160, 13), 'status': 'PASS: real forward + native save/reload equality'}
+Loaded upstream weights: ./Chapter9/fc_densenet_bad.h5
+{'chapter': 'Chapter9', 'model': 'fc_densenet_bad', 'input': (160, 160, 3), 'output': (1, 160, 160, 13), 'status': 'PASS: real forward + native save/reload equality'}

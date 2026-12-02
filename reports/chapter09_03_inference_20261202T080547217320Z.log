@@ -1,0 +1,32 @@
+UTC 2026-12-02T08:05:47.217320+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter9/03_inference.py']
+PROFILE full
+M1 execution: Chapter9, quick=False, headless=True, outputs=./artifacts/quick/Chapter9
+TensorFlow 2.16.2 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+dataset_test/rgb_00001292.png  ==>  dataset_out/rgb_00001292.png + dataset_test/seg_00001292.png
+dataset_test/rgb_00001292.png  ==>  dataset_out/rgb_00001292.png
+dataset_test/rgb_00006837.png  ==>  dataset_out/rgb_00006837.png + dataset_test/seg_00006837.png
+dataset_test/rgb_00006837.png  ==>  dataset_out/rgb_00006837.png
+dataset_test/rgb_00006909.png  ==>  dataset_out/rgb_00006909.png + dataset_test/seg_00006909.png
+dataset_test/rgb_00006909.png  ==>  dataset_out/rgb_00006909.png
+dataset_test/rgb_00006993.png  ==>  dataset_out/rgb_00006993.png + dataset_test/seg_00006993.png
+dataset_test/rgb_00006993.png  ==>  dataset_out/rgb_00006993.png
+dataset_test/rgb_00007071.png  ==>  dataset_out/rgb_00007071.png + dataset_test/seg_00007071.png
+dataset_test/rgb_00007071.png  ==>  dataset_out/rgb_00007071.png
+dataset_test/rgb_00007167.png  ==>  dataset_out/rgb_00007167.png + dataset_test/seg_00007167.png
+dataset_test/rgb_00007167.png  ==>  dataset_out/rgb_00007167.png
+dataset_test/rgb_00026726.png  ==>  dataset_out/rgb_00026726.png + dataset_test/seg_00026726.png
+dataset_test/rgb_00026726.png  ==>  dataset_out/rgb_00026726.png
+dataset_test/rgb_00026781.png  ==>  dataset_out/rgb_00026781.png + dataset_test/seg_00026781.png
+dataset_test/rgb_00026781.png  ==>  dataset_out/rgb_00026781.png
+dataset_test/rgb_00026810.png  ==>  dataset_out/rgb_00026810.png + dataset_test/seg_00026810.png
+dataset_test/rgb_00026810.png  ==>  dataset_out/rgb_00026810.png
+dataset_test/rgb_00026918.png  ==>  dataset_out/rgb_00026918.png + dataset_test/seg_00026918.png
+dataset_test/rgb_00026918.png  ==>  dataset_out/rgb_00026918.png
+dataset_test/rgb_00026990.png  ==>  dataset_out/rgb_00026990.png + dataset_test/seg_00026990.png
+dataset_test/rgb_00026990.png  ==>  dataset_out/rgb_00026990.png
+dataset_test/rgb_00027101.png  ==>  dataset_out/rgb_00027101.png + dataset_test/seg_00027101.png
+dataset_test/rgb_00027101.png  ==>  dataset_out/rgb_00027101.png
+dataset_test/rgb_00027194.png  ==>  dataset_out/rgb_00027194.png + dataset_test/seg_00027194.png
+dataset_test/rgb_00027194.png  ==>  dataset_out/rgb_00027194.png
+Done

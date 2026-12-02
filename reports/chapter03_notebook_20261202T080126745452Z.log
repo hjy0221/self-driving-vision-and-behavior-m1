@@ -1,0 +1,4 @@
+UTC 2026-12-02T08:01:26.745452+00:00
+COMMAND ['./.venv/bin/python', './scripts/extra_checks.py', 'notebook']
+PROFILE quick
+Executed all 8 notebook code cells; no errors allowed.

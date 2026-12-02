@@ -1,0 +1,30 @@
+[38;20m[INFO] Environment: CircuitEnv[0m
+[38;20m[INFO] MetaDrive version: 0.4.3[0m
+[38;20m[INFO] Sensors: [lidar: Lidar(), side_detector: SideDetector(), lane_line_detector: LaneLineDetector()][0m
+[38;20m[INFO] Render Mode: none[0m
+[38;20m[INFO] Horizon (Max steps per agent): None[0m
+[33;20m[WARNING] You have set norm_pixel = False, which means the observation will be uint8 values in [0, 255]. Please make sure you have parsed them later before feeding them to network! (metadrive_env.py:116)[0m
+[38;20m[INFO] Assets version: 0.4.3[0m
+[38;20m[INFO] Known Pipes: CocoaGraphicsPipe[0m
+[38;20m[INFO] Start Scenario Index: 0, Num Scenarios : 1[0m
+LAP 1 completed without reset, distance 560.16 m
+LAP 2 completed without reset, distance 1123.42 m
+{
+  "steps": 2100,
+  "laps": 2,
+  "world_resets": 0,
+  "traffic_vehicles": 30,
+  "obstacles": {
+    "barriers": 115,
+    "cones": 42,
+    "warnings": 17,
+    "roadwork": 40
+  },
+  "distance_m": 1123.935791239024,
+  "max_lane_error_m": 0.4753788263469261,
+  "min_gap_m": 28.487965137948834,
+  "camera_samples": 0,
+  "semantic_pairs": 0,
+  "sign_crops": 0,
+  "lidar_scans": 480
+}

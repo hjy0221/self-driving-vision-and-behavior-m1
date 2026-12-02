@@ -1,0 +1,90 @@
+[
+  {
+    "chapter": "Chapter5",
+    "model": "mnist",
+    "input": [
+      28,
+      28,
+      1
+    ],
+    "output": [
+      1,
+      10
+    ],
+    "status": "PASS: real forward + native save/reload equality"
+  },
+  {
+    "chapter": "Chapter6",
+    "model": "mnist",
+    "input": [
+      28,
+      28,
+      1
+    ],
+    "output": [
+      1,
+      10
+    ],
+    "status": "PASS: real forward + native save/reload equality"
+  },
+  {
+    "chapter": "Chapter6",
+    "model": "cifar10",
+    "input": [
+      32,
+      32,
+      3
+    ],
+    "output": [
+      1,
+      10
+    ],
+    "status": "PASS: real forward + native save/reload equality"
+  },
+  {
+    "chapter": "Chapter8",
+    "model": "behave",
+    "input": [
+      66,
+      200,
+      3
+    ],
+    "output": [
+      1,
+      1
+    ],
+    "status": "PASS: real forward + native save/reload equality"
+  },
+  {
+    "chapter": "Chapter9",
+    "model": "fc_densenet",
+    "input": [
+      160,
+      160,
+      3
+    ],
+    "output": [
+      1,
+      160,
+      160,
+      13
+    ],
+    "status": "PASS: real forward + native save/reload equality"
+  },
+  {
+    "chapter": "Chapter9",
+    "model": "fc_densenet_bad",
+    "input": [
+      160,
+      160,
+      3
+    ],
+    "output": [
+      1,
+      160,
+      160,
+      13
+    ],
+    "status": "PASS: real forward + native save/reload equality"
+  }
+]

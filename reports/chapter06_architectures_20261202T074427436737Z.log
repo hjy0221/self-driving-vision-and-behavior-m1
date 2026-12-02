@@ -1,0 +1,32 @@
+UTC 2026-12-02T07:44:27.436737+00:00
+COMMAND ['./.venv/bin/python', './scripts/extra_checks.py', 'architectures']
+PROFILE quick
+TensorFlow 2.16.2 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+./.venv/lib/python3.11/site-packages/keras/src/layers/convolutional/base_conv.py:107: UserWarning: Do not pass an `input_shape`/`input_dim` argument to a layer. When using Sequential models, prefer using an `Input(shape)` object as the first layer in the model instead.
+  super().__init__(activity_regularizer=activity_regularizer, **kwargs)
+2026-12-02 16:44:29.851697: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M1
+2026-12-02 16:44:29.851727: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 8.00 GB
+2026-12-02 16:44:29.851736: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 2.67 GB
+2026-12-02 16:44:29.851753: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2026-12-02 16:44:29.851767: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+Forward only Chapter4/create_model_1: (28, 28, 1) -> (1, 10)
+Forward only Chapter4/create_model_2_lenet: (28, 28, 1) -> (1, 10)
+Forward only Chapter4/create_model_2_lenet_bigger: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_0: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_1: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_2: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_3: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_4: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_5: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_1: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_2_dropout: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_3_dropout: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_4_dropout: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_5_dropout: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_6_dropout: (28, 28, 1) -> (1, 10)
+Traceback (most recent call last):
+  File "./scripts/extra_checks.py", line 35, in <module>
+    exec(compile(ast.Module(body=nodes,type_ignores=[]),str(source),'exec'),ns)
+  File "./m1/Chapter8/03_train_behavioral_cloning_generator.py", line 22, in <module>
+    from behavioral import expand_name, double_shuffle, shuffle
+ModuleNotFoundError: No module named 'behavioral'

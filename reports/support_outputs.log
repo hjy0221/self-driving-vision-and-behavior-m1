@@ -1,0 +1,14 @@
+UTC 2026-12-02T08:04:33.951261+00:00
+COMMAND ['./.venv/bin/python', 'scripts/verify_outputs.py']
+Arduino got: b'test'
+Traceback (most recent call last):
+  File "./scripts/verify_outputs.py", line 63, in <module>
+    notebook=json.loads((ART/'Chapter3/executed_lane_detection.ipynb').read_text())
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/pathlib.py", line 1058, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: './artifacts/quick/Chapter3/executed_lane_detection.ipynb'

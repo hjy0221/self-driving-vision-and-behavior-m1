@@ -1,0 +1,16 @@
+[
+  {
+    "name": "11_mapping",
+    "status": "PASS",
+    "detail": {
+      "mode": "MetaDrive simulated 2D LiDAR and consecutive-scan ICP",
+      "simulation_steps": 120,
+      "scans": 61,
+      "laser_returns": 51273,
+      "occupied_cells": 4177,
+      "traveled_m": 27.89235291167565,
+      "trajectory_rmse_m": 0.0585220254805899
+    },
+    "log": "11_mapping.log"
+  }
+]

@@ -1,0 +1,4 @@
+UTC 2026-12-02T08:06:05.966818+00:00
+COMMAND ['./.venv/bin/python', 'scripts/check_bag_reader.py']
+M1 execution: Chapter11, quick=False, headless=True, outputs=./artifacts/quick/Chapter11
+PASS: generated ROS1 PointCloud2 fixture, 3 scans, big endian, organized rows with padding. Real Ouster bag remains untested.

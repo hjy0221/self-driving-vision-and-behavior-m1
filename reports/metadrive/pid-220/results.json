@@ -1,0 +1,128 @@
+[
+  {
+    "name": "08_record",
+    "status": "PASS",
+    "detail": {
+      "mode": "record8",
+      "map": "SCS",
+      "seed": 0,
+      "steps": 32,
+      "reason": "step limit",
+      "samples_saved": 96,
+      "model_steering_steps": 0,
+      "displacement_m": 10.299987766143083,
+      "final_speed_kmh": 22.129660452613024,
+      "initial_lane_error_m": 0.6498422622680664,
+      "final_lane_error_m": 0.16776037216186523,
+      "final_target_kmh": 24.0
+    },
+    "log": "08_record.log"
+  },
+  {
+    "name": "08_prepare",
+    "status": "PASS",
+    "detail": {
+      "prepared_images": 192
+    },
+    "log": "08_prepare.log"
+  },
+  {
+    "name": "08_train",
+    "status": "PASS",
+    "detail": "learning/Chapter8/behave.keras",
+    "log": "08_train.log"
+  },
+  {
+    "name": "08_drive",
+    "status": "PASS",
+    "detail": {
+      "mode": "drive8",
+      "map": "SCS",
+      "seed": 0,
+      "steps": 20,
+      "reason": "step limit",
+      "samples_saved": 0,
+      "model_steering_steps": 20,
+      "displacement_m": 3.5949138740406283,
+      "final_speed_kmh": 10.989645849305697,
+      "initial_lane_error_m": 0.00037097930908203125,
+      "final_lane_error_m": 0.7225766181945801,
+      "final_target_kmh": 12.0
+    },
+    "log": "08_drive.log"
+  },
+  {
+    "name": "09_record_train",
+    "status": "PASS",
+    "detail": {
+      "mode": "record9",
+      "map": "SCS",
+      "seed": 0,
+      "steps": 12,
+      "reason": "step limit",
+      "samples_saved": 12,
+      "model_steering_steps": 0,
+      "displacement_m": 1.4175782203674316,
+      "final_speed_kmh": 8.947870731353786,
+      "initial_lane_error_m": 0.0,
+      "final_lane_error_m": 0.0,
+      "semantic_pixel_counts": {
+        "0": 175348,
+        "6": 6974,
+        "7": 120050,
+        "8": 3999,
+        "10": 829
+      },
+      "unknown_semantic_pixels": 0,
+      "final_target_kmh": 24.0
+    },
+    "log": "09_record_train.log"
+  },
+  {
+    "name": "09_record_test",
+    "status": "PASS",
+    "detail": {
+      "mode": "record9",
+      "map": "SC",
+      "seed": 1,
+      "steps": 12,
+      "reason": "step limit",
+      "samples_saved": 12,
+      "model_steering_steps": 0,
+      "displacement_m": 1.5098910331726074,
+      "final_speed_kmh": 9.530564975741376,
+      "initial_lane_error_m": 0.0,
+      "final_lane_error_m": 0.0,
+      "semantic_pixel_counts": {
+        "0": 268663,
+        "6": 6949,
+        "7": 26230,
+        "8": 4280,
+        "10": 1078
+      },
+      "unknown_semantic_pixels": 0,
+      "final_target_kmh": 24.0
+    },
+    "log": "09_record_test.log"
+  },
+  {
+    "name": "09_train",
+    "status": "PASS",
+    "detail": "learning/Chapter9/fc_densenet.keras",
+    "log": "09_train.log"
+  },
+  {
+    "name": "09_inference",
+    "status": "PASS",
+    "detail": {
+      "inference_images": 4
+    },
+    "log": "09_inference.log"
+  },
+  {
+    "name": "10_pid",
+    "status": "FAIL",
+    "detail": "PID didn't drive through the curve",
+    "log": "10_pid.log"
+  }
+]

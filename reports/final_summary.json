@@ -1,0 +1,23 @@
+{
+  "quick_latest": {
+    "PASS": 23
+  },
+  "full_latest": {
+    "PASS": 12
+  },
+  "supplemental_latest": {
+    "syntax": "PASS",
+    "legacy_models": "PASS",
+    "generated_bag_fixture": "PASS",
+    "outputs": "PASS",
+    "dependency_consistency": "PASS"
+  },
+  "unverified": [
+    "Physical serial hardware",
+    "Actual LiDAR recording replay",
+    "Full 150/250-epoch training in Chapters 6\u20139"
+  ],
+  "full_inference_uses_quick_training_checkpoints": true,
+  "quick_run_id": "20261202T094913556586Z",
+  "supplemental_run_id": "20261202T095423044601Z"
+}

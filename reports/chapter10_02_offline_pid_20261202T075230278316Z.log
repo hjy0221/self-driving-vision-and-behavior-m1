@@ -1,0 +1,10 @@
+UTC 2026-12-02T07:52:30.278316+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter10/02_offline_pid.py']
+PROFILE quick
+M1 execution: Chapter10, quick=True, headless=True, outputs=./artifacts/Chapter10
+{
+  "mode": "offline bicycle plant; original PID classes executed",
+  "steps": 800,
+  "final_cross_track_m": 1.104362909709352e-07,
+  "final_speed_kmh": 29.459848757652132
+}

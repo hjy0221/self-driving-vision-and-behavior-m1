@@ -1,0 +1,6 @@
+{
+  "camera_samples": 60,
+  "semantic_pairs": 60,
+  "sign_crops": 50,
+  "lidar_scans": 480
+}

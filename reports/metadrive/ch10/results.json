@@ -1,0 +1,22 @@
+[
+  {
+    "name": "10_pid",
+    "status": "PASS",
+    "detail": {
+      "mode": "pid10",
+      "map": "SCS",
+      "seed": 0,
+      "steps": 300,
+      "reason": "step limit",
+      "samples_saved": 0,
+      "model_steering_steps": 0,
+      "displacement_m": 163.58171354869668,
+      "final_speed_kmh": 16.996479056960148,
+      "initial_lane_error_m": 0.7498421669006348,
+      "final_lane_error_m": 0.35458176916230144,
+      "final_target_kmh": 17.0,
+      "course_heading_change_deg": 43.22602231789393
+    },
+    "log": "10_pid.log"
+  }
+]

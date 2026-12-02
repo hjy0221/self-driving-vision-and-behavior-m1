@@ -1,0 +1,30 @@
+UTC 2026-12-02T08:04:30.486464+00:00
+COMMAND ['./.venv/bin/python', 'scripts/check_legacy_models.py']
+TensorFlow 2.16.2 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+2026-12-02 17:04:32.664652: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M1
+2026-12-02 17:04:32.664701: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 8.00 GB
+2026-12-02 17:04:32.664713: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 2.67 GB
+2026-12-02 17:04:32.664731: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2026-12-02 17:04:32.664745: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+Loaded upstream weights: ./Chapter5/mnist.h5
+{'chapter': 'Chapter5', 'model': 'mnist', 'input': (28, 28, 1), 'output': (1, 10), 'status': 'PASS: real forward + native save/reload equality'}
+Traceback (most recent call last):
+  File "./.venv/lib/python3.11/site-packages/keras/src/ops/operation.py", line 208, in from_config
+    return cls(**config)
+           ^^^^^^^^^^^^^
+TypeError: SpatialDropout2D.__init__() got an unexpected keyword argument 'trainable'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "./scripts/check_legacy_models.py", line 20, in <module>
+    model=load_book_model(chapter,name)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./m1/models.py", line 38, in load_book_model
+    layer = getattr(keras.layers, cls).from_config(cfg)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/keras/src/ops/operation.py", line 210, in from_config
+    raise TypeError(
+TypeError: Error when deserializing class 'SpatialDropout2D' using config={'name': 'spatial_dropout2d_1', 'trainable': True, 'dtype': 'float32', 'rate': 0.2, 'noise_shape': None, 'seed': None}.
+
+Exception encountered: SpatialDropout2D.__init__() got an unexpected keyword argument 'trainable'

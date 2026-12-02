@@ -1,0 +1,12 @@
+COMMAND ['.venv/bin/python', '-u', 'm1/Chapter9/03_inference.py']
+M1 execution: Chapter9, quick=True, headless=True, outputs=artifacts/metadrive-validation/20261202T083304Z/learning/Chapter9
+TensorFlow 2.16.2 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+dataset_test/rgb_00000000.png  ==>  dataset_out/rgb_00000000.png + dataset_test/seg_00000000.png
+dataset_test/rgb_00000000.png  ==>  dataset_out/rgb_00000000.png
+dataset_test/rgb_00000001.png  ==>  dataset_out/rgb_00000001.png + dataset_test/seg_00000001.png
+dataset_test/rgb_00000001.png  ==>  dataset_out/rgb_00000001.png
+dataset_test/rgb_00000002.png  ==>  dataset_out/rgb_00000002.png + dataset_test/seg_00000002.png
+dataset_test/rgb_00000002.png  ==>  dataset_out/rgb_00000002.png
+dataset_test/rgb_00000003.png  ==>  dataset_out/rgb_00000003.png + dataset_test/seg_00000003.png
+dataset_test/rgb_00000003.png  ==>  dataset_out/rgb_00000003.png
+Done

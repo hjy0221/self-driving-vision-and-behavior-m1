@@ -1,0 +1,2 @@
+M1 execution: Chapter11, quick=False, headless=True, outputs=/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/ch11-regression/Chapter11
+PASS: generated ROS1 PointCloud2 fixture, 3 scans, big endian, organized rows with padding. Real Ouster bag remains untested.

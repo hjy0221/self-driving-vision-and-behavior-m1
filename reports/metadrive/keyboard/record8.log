@@ -1,0 +1,28 @@
+[38;20m[INFO] Environment: MetaDriveEnv[0m
+[38;20m[INFO] MetaDrive version: 0.4.3[0m
+[38;20m[INFO] Sensors: [lidar: Lidar(), side_detector: SideDetector(), lane_line_detector: LaneLineDetector(), MAIN: RGBCamera(320, 180), LEFT: RGBCamera(320, 180), RIGHT: RGBCamera(320, 180), main_camera: MainCamera(960, 600)][0m
+[38;20m[INFO] Render Mode: onscreen[0m
+[38;20m[INFO] Horizon (Max steps per agent): None[0m
+[33;20m[WARNING] You have set norm_pixel = False, which means the observation will be uint8 values in [0, 255]. Please make sure you have parsed them later before feeding them to network! (metadrive_env.py:116)[0m
+[38;20m[INFO] Assets version: 0.4.3[0m
+[38;20m[INFO] Known Pipes: CocoaGraphicsPipe[0m
+[33;20m[WARNING] You are using too large buffer! The height is 180, and width is 320. It may lower the sample efficiency! Consider reducing buffer size or use cuda image by set [image_on_cuda=True]. (base_camera.py:49)[0m
+[33;20m[WARNING] You are using too large buffer! The height is 180, and width is 320. It may lower the sample efficiency! Consider reducing buffer size or use cuda image by set [image_on_cuda=True]. (base_camera.py:49)[0m
+[33;20m[WARNING] You are using too large buffer! The height is 180, and width is 320. It may lower the sample efficiency! Consider reducing buffer size or use cuda image by set [image_on_cuda=True]. (base_camera.py:49)[0m
+[38;20m[INFO] Start Scenario Index: 0, Num Scenarios : 1[0m
+WASD to drive. R toggles recording. Esc finishes the recording.
+recording: on
+{
+  "mode": "record8",
+  "map": "SCS",
+  "seed": 0,
+  "steps": 12,
+  "reason": "step limit",
+  "samples_saved": 36,
+  "model_steering_steps": 0,
+  "displacement_m": 0.6735267640053073,
+  "final_speed_kmh": 6.556064703818564,
+  "initial_lane_error_m": 0.0,
+  "final_lane_error_m": -1.0967254638671875e-05
+}
+PASS: scripted Panda3D keyboard event handlers, real simulator outputs.

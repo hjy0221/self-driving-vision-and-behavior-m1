@@ -1,0 +1,11 @@
+COMMAND ['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python', '-u', '/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter1/01_images.py']
+M1 execution: Chapter1, quick=True, headless=True, outputs=/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/book-circuit-labs/Chapter1
+Image height:  360
+Image width:  640
+Channels:  3
+First pixel (B,G,R):  [159 136 110]
+Blur 0.001851797103881836
+Gaussian 0.009730100631713867
+Median 0.03211808204650879
+Bilateral 0.040513038635253906
+{"chapter": 1, "status": "PASS", "detail": {"filtered_images": 4}}

@@ -1,0 +1,231 @@
+[
+  {
+    "chapter": 1,
+    "status": "PASS",
+    "detail": {
+      "filtered_images": 4
+    },
+    "log": "chapter01.log"
+  },
+  {
+    "chapter": 2,
+    "status": "PASS",
+    "detail": {
+      "verified_serial_messages": 20
+    },
+    "log": "chapter02.log"
+  },
+  {
+    "chapter": 3,
+    "status": "PASS",
+    "detail": {
+      "rendered_lane_frames": 30,
+      "saved_lane_detections": 4,
+      "camera_calibration": "circuit trapezoid"
+    },
+    "log": "chapter03.log"
+  },
+  {
+    "chapter": 4,
+    "status": "PASS",
+    "detail": {
+      "camera_crops": 28,
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        7,
+        7
+      ],
+      "predicted": [
+        6,
+        6,
+        1,
+        7,
+        2,
+        6,
+        6,
+        3,
+        6,
+        6,
+        6,
+        3,
+        6,
+        2,
+        1,
+        1,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        3,
+        2,
+        6,
+        2,
+        0
+      ],
+      "accuracy_on_simulator_digits": 0.14285714285714285
+    },
+    "log": "chapter04.log"
+  },
+  {
+    "chapter": 5,
+    "status": "PASS",
+    "detail": {
+      "augmentation_mosaic": "out_images/Augmented.png"
+    },
+    "log": "chapter05.log"
+  },
+  {
+    "chapter": 6,
+    "status": "PASS",
+    "detail": {
+      "camera_crops": 28,
+      "expected": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        7,
+        7
+      ],
+      "predicted": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "accuracy_on_simulator_digits": 0.10714285714285714
+    },
+    "log": "chapter06.log"
+  },
+  {
+    "chapter": 7,
+    "status": "PASS",
+    "detail": {
+      "ssd_annotated_frames": 3,
+      "accuracy_evaluation": false
+    },
+    "log": "chapter07.log"
+  },
+  {
+    "chapter": 8,
+    "status": "PASS",
+    "detail": {
+      "epochs": 1,
+      "steering_predictions": 16,
+      "mse": 0.037391238391737136
+    },
+    "log": "chapter08.log"
+  },
+  {
+    "chapter": 9,
+    "status": "PASS",
+    "detail": {
+      "epochs": 1,
+      "paired_training_frames": 45,
+      "inference_frames": 4,
+      "road_line_road_vehicle_pixels": [
+        15309,
+        395543,
+        53394
+      ]
+    },
+    "log": "chapter09.log"
+  },
+  {
+    "chapter": 10,
+    "status": "PASS",
+    "detail": {
+      "recorded_control_steps": 480,
+      "distance_m": 271.0089623286658,
+      "max_lateral_error_m": 0.46688575293567425,
+      "max_steering_change": 0.011777751251433044,
+      "road_segments": 6
+    },
+    "log": "chapter10.log"
+  },
+  {
+    "chapter": 11,
+    "status": "PASS",
+    "detail": {
+      "scans": 480,
+      "traveled_m": 271.0089623286658,
+      "trajectory_rmse_m": 5.938201124211789,
+      "occupied_cells": 26690
+    },
+    "log": "chapter11.log"
+  }
+]

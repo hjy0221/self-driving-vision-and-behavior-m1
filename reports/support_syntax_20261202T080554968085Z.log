@@ -1,0 +1,2 @@
+UTC 2026-12-02T08:05:54.968377+00:00
+COMMAND ['./.venv/bin/python', '-m', 'compileall', '-q', 'm1', 'scripts']

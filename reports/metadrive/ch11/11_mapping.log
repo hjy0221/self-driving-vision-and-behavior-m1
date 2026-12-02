@@ -1,0 +1,19 @@
+COMMAND ['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.cache/metadrive-venv/bin/python', '-u', '-m', 'm1.Chapter11.metadrive_mapping']
+[38;20m[INFO] Environment: MetaDriveEnv[0m
+[38;20m[INFO] MetaDrive version: 0.4.3[0m
+[38;20m[INFO] Sensors: [lidar: Lidar(), side_detector: SideDetector(), lane_line_detector: LaneLineDetector()][0m
+[38;20m[INFO] Render Mode: none[0m
+[38;20m[INFO] Horizon (Max steps per agent): None[0m
+[38;20m[INFO] Assets version: 0.4.3[0m
+[38;20m[INFO] Known Pipes: CocoaGraphicsPipe[0m
+[38;20m[INFO] Start Scenario Index: 0, Num Scenarios : 1[0m
+{
+  "mode": "MetaDrive simulated 2D LiDAR and consecutive-scan ICP",
+  "simulation_steps": 120,
+  "scans": 61,
+  "laser_returns": 51273,
+  "occupied_cells": 4177,
+  "traveled_m": 27.89235291167565,
+  "trajectory_rmse_m": 0.0585220254805899
+}
+Outputs: /Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/metadrive-validation/20261202T095410Z/learning/Chapter11/metadrive

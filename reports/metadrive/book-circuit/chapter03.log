@@ -1,0 +1,12 @@
+COMMAND ['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python', '-u', '/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter3/01_lane_detection.py']
+M1 execution: Chapter3, quick=True, headless=True, outputs=/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/book-circuit-labs-recheck/Chapter3
+frame_0088.jpg
+frame_0048.jpg
+frame_0008.jpg
+Saving frame 0
+Saving frame 5
+Saving frame 10
+Saving frame 15
+Saving frame 20
+Saving frame 25
+{"chapter": 3, "status": "PASS", "detail": {"rendered_lane_frames": 30, "saved_lane_detections": 4, "camera_calibration": "circuit trapezoid"}}

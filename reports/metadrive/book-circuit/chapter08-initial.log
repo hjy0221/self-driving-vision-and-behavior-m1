@@ -1,0 +1,18 @@
+COMMAND ['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python', '-u', '/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter8/02_prepare_dataset.py']
+M1 execution: Chapter8, quick=True, headless=True, outputs=/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/book-circuit-labs/Chapter8
+*** Processing  180 files from dataset_in
+dataset_in/00000008_LEFT_-0.00000_0.75000_0.00000_RAW.jpg (66, 200, 3)
+Traceback (most recent call last):
+  File "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter8/02_prepare_dataset.py", line 45, in <module>
+    prepare_files("dataset_in", 0.25)
+  File "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter8/02_prepare_dataset.py", line 37, in prepare_files
+    cv2.imwrite(fix_name(file_out, "jpg", steering_angle, True), img)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter8/behavioral.py", line 20, in fix_name
+    (seq, camera, steer, throttle, brake, img_type) = expand_name(file_name)
+                                                      ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter8/behavioral.py", line 15, in expand_name
+    (seq, camera, steer, throttle, brake, img_type) = parts
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 6)
+{"chapter": 8, "status": "FAIL", "error": "Command '['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python', '-u', '/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter8/02_prepare_dataset.py']' returned non-zero exit status 1."}

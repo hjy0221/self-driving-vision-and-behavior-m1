@@ -1,0 +1,28 @@
+UTC 2026-12-02T09:51:33.564907+00:00
+COMMAND ['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python', '/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter8/06_offline_drive.py']
+PROFILE quick
+M1 execution: Chapter8, quick=True, headless=True, outputs=/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/m1-only-check/Chapter8
+TensorFlow 2.16.2 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+{
+  "mode": "offline recorded images; not live CARLA driving",
+  "samples": 16,
+  "mse": 0.03981917468106193,
+  "predictions": [
+    -0.028042742982506752,
+    -0.030041277408599854,
+    -0.021990546956658363,
+    -0.022681480273604393,
+    -0.015081576071679592,
+    -0.015558880753815174,
+    -0.02748340554535389,
+    -0.029090333729982376,
+    -0.02126358263194561,
+    -0.02256077714264393,
+    -0.015345579013228416,
+    -0.015936685726046562,
+    -0.027300041168928146,
+    -0.029304997995495796,
+    -0.02098412811756134,
+    -0.02267933078110218
+  ]
+}

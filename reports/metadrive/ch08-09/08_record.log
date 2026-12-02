@@ -1,0 +1,27 @@
+COMMAND ['./.cache/metadrive-venv/bin/python', '-u', '-m', 'm1.metadrive_chapters', 'record8', '--auto', '--steps', '32', '--offset', '0.65', '--traffic', '0.05', '--output', './artifacts/metadrive-validation/20261202T083637Z/recordings']
+[38;20m[INFO] Environment: MetaDriveEnv[0m
+[38;20m[INFO] MetaDrive version: 0.4.3[0m
+[38;20m[INFO] Sensors: [lidar: Lidar(), side_detector: SideDetector(), lane_line_detector: LaneLineDetector(), MAIN: RGBCamera(320, 180), LEFT: RGBCamera(320, 180), RIGHT: RGBCamera(320, 180), main_camera: MainCamera(960, 600)][0m
+[38;20m[INFO] Render Mode: onscreen[0m
+[38;20m[INFO] Horizon (Max steps per agent): None[0m
+[33;20m[WARNING] You have set norm_pixel = False, which means the observation will be uint8 values in [0, 255]. Please make sure you have parsed them later before feeding them to network! (metadrive_env.py:116)[0m
+[38;20m[INFO] Assets version: 0.4.3[0m
+[38;20m[INFO] Known Pipes: CocoaGraphicsPipe[0m
+[33;20m[WARNING] You are using too large buffer! The height is 180, and width is 320. It may lower the sample efficiency! Consider reducing buffer size or use cuda image by set [image_on_cuda=True]. (base_camera.py:49)[0m
+[33;20m[WARNING] You are using too large buffer! The height is 180, and width is 320. It may lower the sample efficiency! Consider reducing buffer size or use cuda image by set [image_on_cuda=True]. (base_camera.py:49)[0m
+[33;20m[WARNING] You are using too large buffer! The height is 180, and width is 320. It may lower the sample efficiency! Consider reducing buffer size or use cuda image by set [image_on_cuda=True]. (base_camera.py:49)[0m
+[38;20m[INFO] Start Scenario Index: 0, Num Scenarios : 1[0m
+{
+  "mode": "record8",
+  "map": "SCS",
+  "seed": 0,
+  "steps": 32,
+  "reason": "step limit",
+  "samples_saved": 96,
+  "model_steering_steps": 0,
+  "displacement_m": 10.299987766143083,
+  "final_speed_kmh": 22.129660452613024,
+  "initial_lane_error_m": 0.6498422622680664,
+  "final_lane_error_m": 0.16776037216186523,
+  "final_target_kmh": 24.0
+}

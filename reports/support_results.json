@@ -1,0 +1,214 @@
+[
+  {
+    "check": "syntax",
+    "command": [
+      "./.venv/bin/python",
+      "-m",
+      "compileall",
+      "-q",
+      "m1",
+      "scripts"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.08,
+    "log": "reports/support_syntax.log"
+  },
+  {
+    "check": "legacy_models",
+    "command": [
+      "./.venv/bin/python",
+      "scripts/check_legacy_models.py"
+    ],
+    "exit_code": 1,
+    "status": "FAIL",
+    "seconds": 2.71,
+    "log": "reports/support_legacy_models.log"
+  },
+  {
+    "check": "generated_bag_fixture",
+    "command": [
+      "./.venv/bin/python",
+      "scripts/check_bag_reader.py"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.75,
+    "log": "reports/support_generated_bag_fixture.log"
+  },
+  {
+    "check": "outputs",
+    "command": [
+      "./.venv/bin/python",
+      "scripts/verify_outputs.py"
+    ],
+    "exit_code": 1,
+    "status": "FAIL",
+    "seconds": 3.07,
+    "log": "reports/support_outputs.log"
+  },
+  {
+    "check": "dependency_consistency",
+    "command": [
+      ".tools/bin/uv",
+      "pip",
+      "check",
+      "--python",
+      ".venv/bin/python",
+      "--cache-dir",
+      ".cache/uv"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.09,
+    "log": "reports/support_dependency_consistency.log"
+  },
+  {
+    "check": "syntax",
+    "command": [
+      "./.venv/bin/python",
+      "-m",
+      "compileall",
+      "-q",
+      "m1",
+      "scripts"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.05,
+    "log": "reports/support_syntax_20261202T080554968085Z.log",
+    "run_id": "20261202T080554968085Z",
+    "artifact_root": "./artifacts/quick"
+  },
+  {
+    "check": "legacy_models",
+    "command": [
+      "./.venv/bin/python",
+      "scripts/check_legacy_models.py"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 10.95,
+    "log": "reports/support_legacy_models_20261202T080554968085Z.log",
+    "run_id": "20261202T080554968085Z",
+    "artifact_root": "./artifacts/quick"
+  },
+  {
+    "check": "generated_bag_fixture",
+    "command": [
+      "./.venv/bin/python",
+      "scripts/check_bag_reader.py"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.75,
+    "log": "reports/support_generated_bag_fixture_20261202T080554968085Z.log",
+    "run_id": "20261202T080554968085Z",
+    "artifact_root": "./artifacts/quick"
+  },
+  {
+    "check": "outputs",
+    "command": [
+      "./.venv/bin/python",
+      "scripts/verify_outputs.py"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 3.11,
+    "log": "reports/support_outputs_20261202T080554968085Z.log",
+    "run_id": "20261202T080554968085Z",
+    "artifact_root": "./artifacts/quick"
+  },
+  {
+    "check": "dependency_consistency",
+    "command": [
+      ".tools/bin/uv",
+      "pip",
+      "check",
+      "--python",
+      ".venv/bin/python",
+      "--cache-dir",
+      ".cache/uv"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.13,
+    "log": "reports/support_dependency_consistency_20261202T080554968085Z.log",
+    "run_id": "20261202T080554968085Z",
+    "artifact_root": "./artifacts/quick"
+  },
+  {
+    "check": "syntax",
+    "command": [
+      "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python",
+      "-m",
+      "compileall",
+      "-q",
+      "m1",
+      "scripts"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.08,
+    "log": "reports/support_syntax_20261202T095423044601Z.log",
+    "run_id": "20261202T095423044601Z",
+    "artifact_root": "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/m1-only-check"
+  },
+  {
+    "check": "legacy_models",
+    "command": [
+      "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python",
+      "scripts/check_legacy_models.py"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 7.97,
+    "log": "reports/support_legacy_models_20261202T095423044601Z.log",
+    "run_id": "20261202T095423044601Z",
+    "artifact_root": "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/m1-only-check"
+  },
+  {
+    "check": "generated_bag_fixture",
+    "command": [
+      "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python",
+      "scripts/check_bag_reader.py"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 1.27,
+    "log": "reports/support_generated_bag_fixture_20261202T095423044601Z.log",
+    "run_id": "20261202T095423044601Z",
+    "artifact_root": "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/m1-only-check"
+  },
+  {
+    "check": "outputs",
+    "command": [
+      "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python",
+      "scripts/verify_outputs.py"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.46,
+    "log": "reports/support_outputs_20261202T095423044601Z.log",
+    "run_id": "20261202T095423044601Z",
+    "artifact_root": "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/m1-only-check"
+  },
+  {
+    "check": "dependency_consistency",
+    "command": [
+      ".tools/bin/uv",
+      "pip",
+      "check",
+      "--python",
+      ".venv/bin/python",
+      "--cache-dir",
+      ".cache/uv"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.18,
+    "log": "reports/support_dependency_consistency_20261202T095423044601Z.log",
+    "run_id": "20261202T095423044601Z",
+    "artifact_root": "/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/m1-only-check"
+  }
+]

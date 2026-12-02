@@ -1,0 +1,13 @@
+UTC 2026-12-02T07:43:41.819455+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter1/02_pedestrians.py']
+PROFILE quick
+M1 execution: Chapter1, quick=True, headless=True, outputs=./artifacts/Chapter1
+2 1.05 Time:  0.1109309196472168 Thresholds 0 1 Boxes 3
+2 1.05 Time:  0.09964895248413086 Thresholds 0 3 Boxes 2
+2 1.05 Time:  0.10067033767700195 Thresholds 0.2 1 Boxes 2
+2 1.05 Time:  0.1070399284362793 Thresholds 0.2 3 Boxes 2
+4 1.05 Time:  0.02755427360534668 Thresholds 0 1 Boxes 2
+8 1.05 Time:  0.010955095291137695 Thresholds 0 1 Boxes 2
+2 1.2 Time:  0.06100010871887207 Thresholds 0 1 Boxes 3
+4 1.2 Time:  0.016011953353881836 Thresholds 0 1 Boxes 2
+8 1.2 Time:  0.0056378841400146484 Thresholds 0 1 Boxes 0

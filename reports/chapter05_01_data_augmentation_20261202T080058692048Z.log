@@ -1,0 +1,6 @@
+UTC 2026-12-02T08:00:58.692048+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter5/01_data_augmentation.py']
+PROFILE full
+M1 execution: Chapter5, quick=False, headless=True, outputs=./artifacts/Chapter5
+(1, 180, 120, 3)
+(1, 180, 120, 3)

@@ -1,0 +1,14 @@
+UTC 2026-12-02T07:43:09.103260+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter2/testSerialSimulator.py']
+PROFILE quick
+M1 execution: Chapter2, quick=True, headless=True, outputs=./artifacts/Chapter2
+0
+Arduino got: "My car drives itself"
+read one byte =  W
+read multiple bytes =  e used to
+read a line =  drive cars.
+
+Serial port information...
+    Serial<id=0xa81c10, open=<bound method Serial.isOpen of <fakeSerial.Serial object at 0x123588d10>>>( port='0', baudrate=9600, bytesize=8, parity='N', stopbits=1, xonxoff=0, rtscts=0)
+Serial port open = True
+Serial port open = False

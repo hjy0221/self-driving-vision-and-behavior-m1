@@ -1,0 +1,49 @@
+UTC 2026-12-02T08:01:34.088873+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter5/02_mnist.py']
+PROFILE quick
+M1 execution: Chapter5, quick=True, headless=True, outputs=./artifacts/quick/Chapter5
+TensorFlow 2.16.2 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+(60000, 28, 28)
+(60000, 28, 28, 1)
+Loaded upstream weights: ./Chapter5/mnist.h5
+Model: "mnist"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ input_layer (InputLayer)        │ (None, 28, 28, 1)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_1 (Conv2D)               │ (None, 28, 28, 6)      │           156 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d_1 (MaxPooling2D)  │ (None, 14, 14, 6)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_2 (Conv2D)               │ (None, 10, 10, 16)     │         2,416 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d_2 (MaxPooling2D)  │ (None, 5, 5, 16)       │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ flatten_1 (Flatten)             │ (None, 400)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 120)            │        48,120 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_2 (Dense)                 │ (None, 84)             │        10,164 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_3 (Dense)                 │ (None, 10)             │           850 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 61,706 (241.04 KB)
+ Trainable params: 61,706 (241.04 KB)
+ Non-trainable params: 0 (0.00 B)
+H5 Output: keras_tensor_8
+H5 Input: keras_tensor
+
+[1m1/2[0m [32m━━━━━━━━━━[0m[37m━━━━━━━━━━[0m [1m0s[0m 169ms/step - accuracy: 1.0000 - loss: 0.0028
+[1m2/2[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 16ms/step - accuracy: 0.9896 - loss: 0.0110
+Validation loss: 0.015142700634896755
+Validation accuracy: 0.984375
+Expected: 7
+First prediction prob: [[6.3424675e-14 6.1755131e-06 2.5011627e-08 2.2640762e-07 9.0170026e-08
+  7.4626673e-11 5.6195684e-13 9.9999273e-01 1.9735309e-09 7.3219360e-07]]
+First prediction: 7
+Activations: (10, 28, 28, 6)
+Activations: (10, 14, 14, 6)
+Activations: (10, 10, 10, 16)
+WARNING:tensorflow:5 out of the last 5 calls to <function TensorFlowTrainer.make_predict_function.<locals>.one_step_on_data_distributed at 0x14639e020> triggered tf.function retracing. Tracing is expensive and the excessive number of tracings could be due to (1) creating @tf.function repeatedly in a loop, (2) passing tensors with different shapes, (3) passing Python objects instead of tensors. For (1), please define your @tf.function outside of the loop. For (2), @tf.function has reduce_retracing=True option that can avoid unnecessary retracing. For (3), please refer to https://www.tensorflow.org/guide/function#controlling_retracing and https://www.tensorflow.org/api_docs/python/tf/function for  more details.
+Activations: (10, 5, 5, 16)

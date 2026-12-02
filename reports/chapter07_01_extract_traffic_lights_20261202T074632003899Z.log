@@ -1,0 +1,72 @@
+UTC 2026-12-02T07:46:32.003899+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter7/01_extract_traffic_lights.py']
+PROFILE quick
+M1 execution: Chapter7, quick=True, headless=True, outputs=./artifacts/Chapter7
+Downloading data from https://download.tensorflow.org/models/object_detection/tf2/20200711/ssd_resnet50_v1_fpn_640x640_coco17_tpu-8.tar.gz
+Traceback (most recent call last):
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/urllib/request.py", line 1361, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/http/client.py", line 1351, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/http/client.py", line 1397, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/http/client.py", line 1346, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/http/client.py", line 1106, in _send_output
+    self.send(msg)
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/http/client.py", line 1044, in send
+    self.connect()
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/http/client.py", line 1523, in connect
+    self.sock = self._context.wrap_socket(self.sock,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/ssl.py", line 519, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/ssl.py", line 1129, in _create
+    self.do_handshake()
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/ssl.py", line 1407, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'download.tensorflow.org'. (_ssl.c:1018)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "./.venv/lib/python3.11/site-packages/keras/src/utils/file_utils.py", line 291, in get_file
+    urlretrieve(origin, fpath, DLProgbar())
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/urllib/request.py", line 241, in urlretrieve
+    with contextlib.closing(urlopen(url, data)) as fp:
+                            ^^^^^^^^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/urllib/request.py", line 519, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/urllib/request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/urllib/request.py", line 1404, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.runtime/cpython-3.11.18-macos-aarch64-none/lib/python3.11/urllib/request.py", line 1364, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'download.tensorflow.org'. (_ssl.c:1018)>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "./m1/Chapter7/01_extract_traffic_lights.py", line 13, in <module>
+    model = object_detection.load_ssd_coco()
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./m1/Chapter7/object_detection.py", line 59, in load_ssd_coco
+    return load_model("ssd_resnet50_v1_fpn_640x640_coco17_tpu-8")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./m1/Chapter7/object_detection.py", line 43, in load_model
+    model_dir = tf.keras.utils.get_file(fname=model_name, untar=True, origin=url)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./.venv/lib/python3.11/site-packages/keras/src/utils/file_utils.py", line 295, in get_file
+    raise Exception(error_msg.format(origin, e.errno, e.reason))
+Exception: URL fetch failure on https://download.tensorflow.org/models/object_detection/tf2/20200711/ssd_resnet50_v1_fpn_640x640_coco17_tpu-8.tar.gz: None -- [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'download.tensorflow.org'. (_ssl.c:1018)

@@ -1,0 +1,8 @@
+M1 execution: Chapter11, quick=False, headless=True, outputs=/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/ch11-regression/Chapter11
+{
+  "mode": "synthetic geometry test; not real sensor SLAM",
+  "scans": 20,
+  "points": 30000,
+  "occupied_cells": 1924,
+  "trajectory_rmse_m": 9.546801609632875e-05
+}

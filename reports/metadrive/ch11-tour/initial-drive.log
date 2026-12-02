@@ -1,0 +1,19 @@
+[38;20m[INFO] Environment: MetaDriveEnv[0m
+[38;20m[INFO] MetaDrive version: 0.4.3[0m
+[38;20m[INFO] Sensors: [lidar: Lidar(), side_detector: SideDetector(), lane_line_detector: LaneLineDetector()][0m
+[38;20m[INFO] Render Mode: none[0m
+[38;20m[INFO] Horizon (Max steps per agent): None[0m
+[38;20m[INFO] Assets version: 0.4.3[0m
+[38;20m[INFO] Known Pipes: CocoaGraphicsPipe[0m
+[38;20m[INFO] Start Scenario Index: 0, Num Scenarios : 4[0m
+START cycle=1 course=Four-way intersection blocks=XS route=169.8m targets=84
+[38;20m[INFO] Episode ended! Scenario Index: 1 Reason: arrive_dest.[0m
+PASS {"course": "Four-way intersection", "blocks": "XS", "seed": 1, "cycle": 1, "render_mode": "headless", "steps": 394, "scans": 395, "landmarks": 84, "traveled_m": 159.65367284296894, "heading_span_deg": 90.00096130371092, "road_segments": 5, "traffic_vehicles": 3, "occupied_cells": 23916, "trajectory_rmse_m": 0.7092532778918031, "arrived": true, "collision": false, "out_of_road": false, "video_frames": 0, "status": "PASS"}
+START cycle=1 course=Roundabout blocks=OS route=185.2m targets=95
+[38;20m[INFO] Episode ended! Scenario Index: 2 Reason: crash vehicle [0m
+FAIL {"course": "Roundabout", "blocks": "OS", "seed": 2, "cycle": 1, "render_mode": "headless", "steps": 120, "scans": 121, "landmarks": 95, "traveled_m": 45.240447030576476, "heading_span_deg": 3.392593383789077, "road_segments": 3, "traffic_vehicles": 5, "occupied_cells": 7145, "trajectory_rmse_m": 0.27395007558777923, "arrived": false, "collision": true, "out_of_road": false, "video_frames": 0, "status": "FAIL"}
+START cycle=1 course=T-junction and lane merge blocks=TY route=183.1m targets=78
+[38;20m[INFO] Episode ended! Scenario Index: 3 Reason: arrive_dest.[0m
+PASS {"course": "T-junction and lane merge", "blocks": "TY", "seed": 3, "cycle": 1, "render_mode": "headless", "steps": 426, "scans": 427, "landmarks": 78, "traveled_m": 172.85454168989708, "heading_span_deg": 90.00095468643124, "road_segments": 6, "traffic_vehicles": 3, "occupied_cells": 26541, "trajectory_rmse_m": 0.9229399047904938, "arrived": true, "collision": false, "out_of_road": false, "video_frames": 0, "status": "PASS"}
+START cycle=1 course=Successive curves blocks=CCS route=527.6m targets=282
+FAIL {"course": "Successive curves", "blocks": "CCS", "seed": 0, "cycle": 1, "render_mode": "headless", "steps": 1100, "scans": 1101, "landmarks": 282, "traveled_m": 453.5335883542541, "heading_span_deg": 239.53892135620114, "road_segments": 7, "traffic_vehicles": 10, "occupied_cells": 71557, "trajectory_rmse_m": 9.453527283624785, "arrived": false, "collision": false, "out_of_road": false, "video_frames": 0, "status": "FAIL"}

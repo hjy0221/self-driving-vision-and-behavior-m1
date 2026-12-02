@@ -1,0 +1,13 @@
+UTC 2026-12-02T09:49:14.406943+00:00
+COMMAND ['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python', '/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter1/02_pedestrians.py']
+PROFILE quick
+M1 execution: Chapter1, quick=True, headless=True, outputs=/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/m1-only-check/Chapter1
+2 1.05 Time:  0.15328311920166016 Thresholds 0 1 Boxes 3
+2 1.05 Time:  0.23915719985961914 Thresholds 0 3 Boxes 2
+2 1.05 Time:  0.12139511108398438 Thresholds 0.2 1 Boxes 2
+2 1.05 Time:  0.12038207054138184 Thresholds 0.2 3 Boxes 2
+4 1.05 Time:  0.036070823669433594 Thresholds 0 1 Boxes 2
+8 1.05 Time:  0.015156030654907227 Thresholds 0 1 Boxes 2
+2 1.2 Time:  0.06536102294921875 Thresholds 0 1 Boxes 3
+4 1.2 Time:  0.02175593376159668 Thresholds 0 1 Boxes 2
+8 1.2 Time:  0.0070819854736328125 Thresholds 0 1 Boxes 0

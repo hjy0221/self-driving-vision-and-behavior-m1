@@ -1,0 +1,18 @@
+UTC 2026-12-02T07:54:33.084946+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter1/03_calibration.py']
+PROFILE full
+M1 execution: Chapter1, quick=False, headless=True, outputs=./artifacts/Chapter1
+DSC_3667.JPG :  True (683, 1024)
+DSC_3666.JPG :  True (683, 1024)
+DSC_3664.JPG :  True (683, 1024)
+DSC_3665.JPG :  True (683, 1024)
+DSC_3661.JPG :  True (683, 1024)
+DSC_3662.JPG :  True (683, 1024)
+DSC_3663.JPG :  True (683, 1024)
+DSC_3685.JPG :  True (683, 1024)
+DSC_3679.JPG :  True (683, 1024)
+DSC_3678.JPG :  True (683, 1024)
+DSC_3682.JPG :  True (683, 1024)
+DSC_3680.JPG :  True (683, 1024)
+DSC_3681.JPG :  True (683, 1024)
+0 0 1023 682 1024 683

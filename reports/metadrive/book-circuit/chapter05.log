@@ -1,0 +1,5 @@
+COMMAND ['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python', '-u', '/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter5/01_data_augmentation.py']
+M1 execution: Chapter5, quick=True, headless=True, outputs=/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/book-circuit-labs/Chapter5
+(1, 180, 120, 3)
+(1, 180, 120, 3)
+{"chapter": 5, "status": "PASS", "detail": {"augmentation_mosaic": "out_images/Augmented.png"}}

@@ -1,0 +1,11 @@
+UTC 2026-12-02T09:53:49.228024+00:00
+COMMAND ['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python', '/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/m1/Chapter11/02_offline_mapping.py']
+PROFILE quick
+M1 execution: Chapter11, quick=True, headless=True, outputs=/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/artifacts/m1-only-check/Chapter11
+{
+  "mode": "synthetic geometry test; not real sensor SLAM",
+  "scans": 20,
+  "points": 30000,
+  "occupied_cells": 1924,
+  "trajectory_rmse_m": 9.546801609632875e-05
+}

@@ -1,0 +1,14 @@
+UTC 2026-12-02T07:43:07.796480+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter1/02_pedestrians.py']
+PROFILE quick
+M1 execution: Chapter1, quick=True, headless=True, outputs=./artifacts/Chapter1
+Traceback (most recent call last):
+  File "./m1/Chapter1/02_pedestrians.py", line 38, in <module>
+    detect_pedestrians_hog("ped.jpg", 2, 1.05, 0, 1)
+  File "./m1/Chapter1/02_pedestrians.py", line 24, in detect_pedestrians_hog
+    (boxes, weights) = hog.detectMultiScale(hog_image, winStride=(stride, stride), padding=(0, 0), scale=scale, hitThreshold=hitThreshold, finalThreshold=finalThreshold)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+cv2.error: OpenCV(4.10.0) :-1: error: (-5:Bad argument) in function 'detectMultiScale'
+> Overload resolution failed:
+>  - 'finalThreshold' is an invalid keyword argument for HOGDescriptor.detectMultiScale()
+>  - 'finalThreshold' is an invalid keyword argument for HOGDescriptor.detectMultiScale()

@@ -1,0 +1,24 @@
+UTC 2026-12-02T09:49:52.627360+00:00
+COMMAND ['/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/.venv/bin/python', '/Users/hajaeyun/Documents/Codex/2026-12-02/hands-on-vision-and-behavior-for/scripts/extra_checks.py', 'architectures']
+PROFILE quick
+TensorFlow 2.16.2 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+2026-12-02 18:49:55.426048: I metal_plugin/src/device/metal_device.cc:1154] Metal device set to: Apple M1
+2026-12-02 18:49:55.426133: I metal_plugin/src/device/metal_device.cc:296] systemMemory: 8.00 GB
+2026-12-02 18:49:55.426143: I metal_plugin/src/device/metal_device.cc:313] maxCacheSize: 2.67 GB
+2026-12-02 18:49:55.426164: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:305] Could not identify NUMA node of platform GPU ID 0, defaulting to 0. Your kernel may not have been built with NUMA support.
+2026-12-02 18:49:55.426179: I tensorflow/core/common_runtime/pluggable_device/pluggable_device_factory.cc:271] Created TensorFlow device (/job:localhost/replica:0/task:0/device:GPU:0 with 0 MB memory) -> physical PluggableDevice (device: 0, name: METAL, pci bus id: <undefined>)
+Forward only Chapter4/create_model_1: (28, 28, 1) -> (1, 10)
+Forward only Chapter4/create_model_2_lenet: (28, 28, 1) -> (1, 10)
+Forward only Chapter4/create_model_2_lenet_bigger: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_0: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_1: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_2: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_3: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_4: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_5: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_1: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_2_dropout: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_3_dropout: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_4_dropout: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_5_dropout: (28, 28, 1) -> (1, 10)
+Forward only Chapter6/create_model_bn_6_dropout: (28, 28, 1) -> (1, 10)

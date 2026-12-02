@@ -1,0 +1,26 @@
+UTC 2026-12-02T07:52:13.182680+00:00
+COMMAND ['./.venv/bin/python', './m1/Chapter9/03_inference.py']
+PROFILE quick
+M1 execution: Chapter9, quick=True, headless=True, outputs=./artifacts/Chapter9
+TensorFlow 2.16.2 GPU: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 2s/step
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m2s[0m 2s/step
+dataset_test/rgb_00001292.png  ==>  dataset_out/rgb_00001292.png + dataset_test/seg_00001292.png
+dataset_test/rgb_00001292.png  ==>  dataset_out/rgb_00001292.png
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 35ms/step
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 35ms/step
+dataset_test/rgb_00006837.png  ==>  dataset_out/rgb_00006837.png + dataset_test/seg_00006837.png
+dataset_test/rgb_00006837.png  ==>  dataset_out/rgb_00006837.png
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 28ms/step
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 28ms/step
+dataset_test/rgb_00006909.png  ==>  dataset_out/rgb_00006909.png + dataset_test/seg_00006909.png
+dataset_test/rgb_00006909.png  ==>  dataset_out/rgb_00006909.png
+
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 31ms/step
+[1m1/1[0m [32m━━━━━━━━━━━━━━━━━━━━[0m[37m[0m [1m0s[0m 31ms/step
+dataset_test/rgb_00006993.png  ==>  dataset_out/rgb_00006993.png + dataset_test/seg_00006993.png
+dataset_test/rgb_00006993.png  ==>  dataset_out/rgb_00006993.png
+Done
