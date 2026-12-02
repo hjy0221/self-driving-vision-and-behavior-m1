@@ -49,7 +49,7 @@ brew install python@3.11
 
 ## 코드, 자료 및 출력
 
-실행 코드는 `m1/ChapterN/`에 있다. 루트의 `ChapterN/`에는 M1 실습에 쓰이는 이미지·동영상·학습 자료·가중치가 있다. 새 입력을 사용할 때는 `M1_DATA_ROOT/ChapterN/` 구조를 만들고 별도의 `M1_ARTIFACTS` 디렉터리를 지정한다. 학습 체크포인트, 시뮬레이션 영상과 지도는 기본적으로 Git에서 제외된 로컬 `artifacts/`에 저장한다.
+실행 코드는 `m1/ChapterN/`에 있다. 루트의 `ChapterN/`에는 예제 입력이나 실행 안내가 있다. [README의 장별 목록](README.md#장별-코드와-자료)에서 두 경로를 열 수 있다. 새 입력을 사용할 때는 `M1_DATA_ROOT/ChapterN/` 구조를 만들고 별도의 `M1_ARTIFACTS` 디렉터리를 지정한다. 학습 체크포인트, 시뮬레이션 영상과 지도는 기본적으로 Git에서 제외된 로컬 `artifacts/`에 저장한다.
 
 - [Chapter8–10 MetaDrive 실습](docs/METADRIVE_M1.md)
 - [Chapter11 LiDAR 실습](docs/CHAPTER11_M1.md)
